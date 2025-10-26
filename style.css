@@ -1,0 +1,25 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif;
+    background-color: rgb(18, 18, 39);
+}
+
+.details{
+    text-align: center;
+    color: aliceblue;
+}
+
+.container {
+    margin-top: 150px;
+    justify-items: center;
+}
+
+.btn {
+    width: 150px;
+    height: 30px;
+    border-radius: 25px;
+    background: #242fff;
+    color: azure;
+    border: none;
+}
